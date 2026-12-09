@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XD BRANDS | Official Store</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #111;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #111, #292929, #050505);
+}
+
+.hero h1 {
+  font-size: 55px;
+  letter-spacing: 5px;
+}
+
+.hero p {
+  color: #bbb;
+  margin: 20px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: black;
+  padding: 14px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+h2 {
+  text-align: center;
+  margin: 45px 0 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px 7%;
+}
+
+.product {
+  background: #151515;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+
+.product img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product h3 {
+  margin: 15px 0;
+}
+
+.product p {
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.product button {
+  background: white;
+  color: black;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.about {
+  text-align: center;
+  padding: 60px 20px;
+  background: #111;
+}
+
+.about p {
+  color: #bbb;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+  nav a {
+    margin: 0 7px;
+    font-size: 13px;
+  }
+  .hero h1 {
+    font-size: 35px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">XD BRANDS</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>XD BRANDS</h1>
+  <p>WEAR YOUR IDENTITY.</p>
+  <a href="#shop" class="btn">SHOP NOW</a>
+</section>
+
+<h2 id="shop">OUR COLLECTION</h2>
+
+<section class="products">
+
+  <div class="product">
+    <img src="https://placehold.co/400x400/222/fff?text=BLACK+TEE" alt="Black T-shirt">
+    <h3>Classic Black T-Shirt</h3>
+    <p>₹499</p>
+    <button onclick="alert('Product selected!')">SHOP NOW</button>
+  </div>
+
+  <div class="product">
+    <img src="https://placehold.co/400x400/222/fff?text=WHITE+TEE" alt="White T-shirt">
+    <h3>Classic White T-Shirt</h3>
+    <p>₹499</p>
+    <button onclick="alert('Product selected!')">SHOP NOW</button>
+  </div>
+
+  <div class="product">
+    <img src="https://placehold.co/400x400/222/fff?text=HOODIE" alt="Hoodie">
+    <h3>Premium Hoodie</h3>
+    <p>₹999</p>
+    <button onclick="alert('Product selected!')">SHOP NOW</button>
+  </div>
+
+</section>
+
+<section class="about" id="about">
+  <h2>ABOUT XD BRANDS</h2>
+  <p>Discover your style. Wear your identity.</p>
+  <p>Welcome to the official XD BRANDS store.</p>
+</section>
+
+<footer>
+  © 2026 XD BRANDS. All Rights Reserved.
+</footer>
+
+</body>
+</html>
